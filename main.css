@@ -8,14 +8,13 @@
   padding-bottom: 25px;
 }
 .jumbotron {
-  font-family: "Ubuntu";
-  height: 100vh;
+  font-family: "Ubuntu", sans-serif;
+  margin-bottom: 0;
   background-color: white;
 }
 
 .vertical-center {
-  min-height: 100%; /* Fallback for browsers do NOT support vh unit */
-  min-height: 100vh; /* These two lines are counted as one :-)       */
+  min-height: 65vh;
 
   display: flex;
   align-items: center;
@@ -28,11 +27,10 @@
 
 .card-img-top {
   display: block;
-  align-self: center;
-  max-width: 200px;
-  max-height: 350px;
-  width: auto;
-  height: auto;
+  width: 100%;
+  height: 220px;
+  padding: 16px;
+  object-fit: contain;
   background: transparent;
 }
 
@@ -74,4 +72,48 @@
   background-color: black;
   color: white;
   text-align: center;
+  padding: 24px 0;
+}
+
+.footer a {
+  color: white;
+}
+
+.job {
+  margin-bottom: 28px;
+}
+
+.job ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.job-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  background: #343a40;
+  color: white;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+@media (max-width: 575px) {
+  .job-tile,
+  .job > img {
+    width: 52px;
+    height: 52px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient {
+    -webkit-animation: none;
+    animation: none;
+  }
 }
